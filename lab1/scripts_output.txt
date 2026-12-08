@@ -1,0 +1,20 @@
+--- hello.sh
+Hello World
+--- welcome.sh
+Welcome back tareq! Today is Tuesday, which is the best day of the entire week!
+Your Bash shell version is: 5.2.21(1)-release. Enjoy!
+--- compare.sh
+Are UNIX and GNU strings equal?
+1
+Is 100 equal to 100 ?
+0
+--- if_example.sh
+100 is less than 200!
+--- if_else.sh
+400 is greater than 200!
+--- backup.sh
+Files to be included:51
+Directories to be included:11
+Backup of /home/tareq completed!
+Details about the output backup file:
+-rw-r--r-- 1 tareq tareq 13012 Dec  8 15:42 /tmp/tareq_home_2026-12-08_154225.tar.gz

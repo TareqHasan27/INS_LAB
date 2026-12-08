@@ -1,0 +1,57 @@
+=== Ex 6/7: permissions ===
+-rw-r--r-- 1 tareq tareq 0 Dec  8 15:33 foobar
+-rw-r--r-- 1 tareq tareq 0 Dec  8 15:33 foobar
+-rw-r--r-- 1 tareq tareq 0 Dec  8 15:33 foobar
+-rwxr-xr-- 1 tareq tareq 0 Dec  8 15:33 foobar
+-rwxrw-r-- 1 tareq tareq 0 Dec  8 15:33 foobar
+=== Ex 7-4: directory tree ===
+dir:
+total 4
+drwxrwx--- 2 tareq tareq 4096 Dec  8 15:33 sub
+
+dir/sub:
+total 0
+-rw-rw---- 1 tareq tareq 0 Dec  8 15:33 f.txt
+=== Ex 11: environment variables ===
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git/mingw64/bin:/mnt/c/Program Files/Git/usr/bin:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Maven/apache-maven-3.9.15/bin:/mnt/d/Tareq/Puku Editor/bin:/mnt/d/hadoop/hadoop-3.3.6/bin:/mnt/d/hadoop/hadoop-3.3.6/sbin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/Git/bin:/mnt/d/Microsoft VS Code/bin:/mnt/c/Program Files/JetBrains/IntelliJ IDEA Community Edition 2023.3.4/bin:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/DockerDesktop/resources/bin:/mnt/d/Microsoft VS Code/bin/copilot-shim:/snap/bin
+/home/tareq
+/data/kurs/adit/bin:/data/kurs/TDDI09/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/MinGW/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git/mingw64/bin:/mnt/c/Program Files/Git/usr/bin:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Maven/apache-maven-3.9.15/bin:/mnt/d/Tareq/Puku Editor/bin:/mnt/d/hadoop/hadoop-3.3.6/bin:/mnt/d/hadoop/hadoop-3.3.6/sbin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python312/:/mnt/c/Program Files/Git/bin:/mnt/d/Microsoft VS Code/bin:/mnt/c/Program Files/JetBrains/IntelliJ IDEA Community Edition 2023.3.4/bin:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/DockerDesktop/resources/bin:/mnt/d/Microsoft VS Code/bin/copilot-shim:/snap/bin
+=== Ex 12: redirection ===
+--- (a) command > file1
+[file1]:
+OOOO
+--- (b) command 2>&1 > file1
+EEEE
+[file1]:
+OOOO
+--- (c) command > file1 2>&1
+[file1]:
+OOOO
+EEEE
+=== Ex 13: pipelines ===
+/mnt/wslg/wlog.log
+/mnt/wslg/weston.log
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I0S9JFQ.pptx
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I15OX8V.pptx
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I1V5W9D.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I2MVMIY.pptx
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I39EHK2.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I4MY8QO
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I4OB47C.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I53XDG4.pptx
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I5V7G64.pptx
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$I5YBOPC.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IAFNIBT.pdf
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IBFXP35.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IC3TCBC.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$ICZ2FJA
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$ID1OWWL.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IEKME28.pdf
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IEZVE4N.mkv
+/mnt/c/$Recycle.Bin/S-1-5-21-45927486-76926755-1055280724-1001/$IF1FWZO.lnk
+--- 13-1(b) and (c)
+EEEE
+EEEE
+=== Ex 14-2/14-4: background process ===
+tareq      17344  0.0  0.0   5088  1316 pts/0    S+   15:33   0:00 ping 127.0.0.1
+done
